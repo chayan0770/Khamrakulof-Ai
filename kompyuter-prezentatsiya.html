@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kompyuter: To'liq Qo'llanma</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/black.min.css">
+    <style>
+        .reveal h1, .reveal h2, .reveal h3 {
+            text-transform: none;
+            font-weight: bold;
+        }
+        .reveal {
+            font-size: 32px;
+        }
+        .reveal ul {
+            text-align: left;
+        }
+        .component-box {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 5px solid #42affa;
+        }
+        .price-tag {
+            color: #4CAF50;
+            font-weight: bold;
+        }
+
+        .warning {
+            color: #ff6b6b;
+            font-weight: bold;
+        }
+        .highlight {
+            color: #ffd93d;
+            font-weight: bold;
+        }
+        .small-text {
+            font-size: 0.8em;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .compatibility-good {
+            color: #4CAF50;
+        }
+        .compatibility-bad {
+            color: #ff6b6b;
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            
+            <!-- Slayd 1: Kirish -->
+            <section>
+                <h1>💻 KOMPYUTER</h1>
+                <h3>To'liq qo'llanma: Qismlar, Tanlash, Moslashtirish</h3>
+                <p class="small-text">Video blogger uchun professional qo'llanma</p>
+
+            </section>
+
+            <!-- Slayd 2: Kompyuter nima? -->
+            <section>
+                <h2>Kompyuter nima?</h2>
+                <div class="component-box">
+                    <p><strong>Kompyuter</strong> - bu ma'lumotlarni qayta ishlovchi elektron qurilma</p>
+                </div>
+                <ul>
+                    <li>📥 <strong>INPUT</strong> - Ma'lumot qabul qiladi</li>
+                    <li>⚙️ <strong>PROCESSING</strong> - Ma'lumotni qayta ishlaydi</li>
+                    <li>📤 <strong>OUTPUT</strong> - Natija chiqaradi</li>
+                    <li>💾 <strong>STORAGE</strong> - Ma'lumot saqlaydi</li>
+                </ul>
+            </section>
+
+            <!-- Slayd 3: Tarix - Boshlang'ich -->
+            <section>
+                <h2>📜 Kompyuter Tarixi</h2>
+                <h3>Boshlang'ich (1940-1970)</h3>
+                <ul>
+                    <li><strong>1946</strong> - ENIAC: Birinchi elektron kompyuter (30 tonna!)</li>
+                    <li><strong>1950-lar</strong> - Tranzistorlar paydo bo'ldi</li>
+
+                    <li><strong>1960-lar</strong> - Mikrosxemalar (IC) yaratildi</li>
+                    <li><strong>1971</strong> - Birinchi mikroprotsessor (Intel 4004)</li>
+                </ul>
+                <p class="small-text">Kompyuterlar xonani to'ldirgan ulkan mashinalardan boshlanadi</p>
+            </section>
+
+            <!-- Slayd 4: Tarix - Zamonaviy -->
+            <section>
+                <h2>📜 Kompyuter Tarixi</h2>
+                <h3>Zamonaviy davr (1980-hozir)</h3>
+                <ul>
+                    <li><strong>1981</strong> - IBM PC: Shaxsiy kompyuter davri boshlanadi</li>
+                    <li><strong>1990-lar</strong> - Internet va Windows 95</li>
+                    <li><strong>2000-lar</strong> - Ko'p yadroli protsessorlar</li>
+                    <li><strong>2010-lar</strong> - SSD, gaming, streaming</li>
+                    <li><strong>2020-lar</strong> - AI, DDR5, PCIe 5.0</li>
+                </ul>
+            </section>
+
+            <!-- Slayd 5: Asosiy qismlar - Umumiy -->
+
+            <section>
+                <h2>🔧 Kompyuterning Asosiy Qismlari</h2>
+                <div class="grid-2">
+                    <div>
+                        <p>1. 🧠 CPU (Protsessor)</p>
+                        <p>2. 🎮 GPU (Video karta)</p>
+                        <p>3. 🏠 Motherboard</p>
+                        <p>4. 🎯 RAM (Operativ xotira)</p>
+                    </div>
+                    <div>
+                        <p>5. 💾 Storage (SSD/HDD)</p>
+                        <p>6. ⚡ PSU (Quvvat bloki)</p>
+                        <p>7. 🌊 Cooling (Sovutish)</p>
+                        <p>8. 📦 Case (Korpus)</p>
+                    </div>
+                </div>
+                <p class="highlight">Har bir qism muhim va bir-biriga bog'liq!</p>
+            </section>
+
+            <!-- Slayd 6: CPU - Batafsil -->
+            <section>
+                <h2>🧠 CPU (Protsessor)</h2>
+                <h3>Kompyuterning "miyasi"</h3>
+
+                <div class="component-box">
+                    <p><strong>Vazifasi:</strong> Barcha hisob-kitoblarni bajaradi</p>
+                </div>
+                <ul>
+                    <li><strong>Yadrolar (Cores):</strong> 4, 6, 8, 16, 32...</li>
+                    <li><strong>Tezlik (GHz):</strong> 3.5 GHz, 5.0 GHz...</li>
+                    <li><strong>Cache:</strong> Tezkor xotira (L1, L2, L3)</li>
+                    <li><strong>Socket:</strong> AM5 (AMD), LGA1700 (Intel)</li>
+                </ul>
+                <p class="small-text"><strong>Ishlatiladi:</strong> Dasturlar ishga tushirish, hisoblashlar, multitasking</p>
+            </section>
+
+            <!-- Slayd 7: CPU - Brendlar -->
+            <section>
+                <h2>🧠 CPU Brendlari</h2>
+                <div class="grid-2">
+                    <div class="component-box">
+                        <h3>🔵 Intel</h3>
+                        <p>Core i3, i5, i7, i9</p>
+
+                        <p class="small-text">13-avlod, 14-avlod</p>
+                        <p class="price-tag">$100-600</p>
+                    </div>
+                    <div class="component-box">
+                        <h3>🔴 AMD</h3>
+                        <p>Ryzen 3, 5, 7, 9</p>
+                        <p class="small-text">5000, 7000, 9000 seriya</p>
+                        <p class="price-tag">$100-700</p>
+                    </div>
+                </div>
+                <p class="highlight">Gaming uchun: i5/Ryzen 5 yoki yuqorisi</p>
+                <p class="highlight">Ofis uchun: i3/Ryzen 3 yetarli</p>
+            </section>
+
+            <!-- Slayd 8: GPU - Batafsil -->
+            <section>
+                <h2>🎮 GPU (Video Karta)</h2>
+                <h3>Grafika va o'yinlar uchun</h3>
+                <div class="component-box">
+                    <p><strong>Vazifasi:</strong> Rasm, video, o'yinlarni render qilish</p>
+
+                </div>
+                <ul>
+                    <li><strong>VRAM:</strong> 4GB, 8GB, 12GB, 16GB</li>
+                    <li><strong>CUDA/Stream Processors:</strong> Ko'proq = tezroq</li>
+                    <li><strong>Clock Speed:</strong> MHz/GHz hisobida</li>
+                    <li><strong>Interface:</strong> PCIe 4.0, 5.0</li>
+                </ul>
+                <p class="small-text"><strong>Ishlatiladi:</strong> O'yin o'ynash, video montaj, 3D modellashtirish</p>
+            </section>
+
+            <!-- Slayd 9: GPU - Brendlar -->
+            <section>
+                <h2>🎮 GPU Brendlari</h2>
+                <div class="grid-2">
+                    <div class="component-box">
+                        <h3>🟢 NVIDIA</h3>
+                        <p>GTX, RTX seriya</p>
+                        <p class="small-text">RTX 4060, 4070, 4080, 4090</p>
+                        <p class="price-tag">$200-2000</p>
+
+                    </div>
+                    <div class="component-box">
+                        <h3>🔴 AMD</h3>
+                        <p>RX seriya</p>
+                        <p class="small-text">RX 7600, 7700, 7800, 7900</p>
+                        <p class="price-tag">$200-1000</p>
+                    </div>
+                </div>
+                <p class="warning">⚠️ Ofis ishi uchun alohida GPU shart emas!</p>
+                <p class="highlight">Gaming/Video editing: RTX 4060 yoki yuqorisi tavsiya</p>
+            </section>
+
+            <!-- Slayd 10: Motherboard -->
+            <section>
+                <h2>🏠 Motherboard (Ona Plata)</h2>
+                <h3>Hamma narsani birlashtiruvchi asos</h3>
+                <div class="component-box">
+                    <p><strong>Vazifasi:</strong> Barcha qismlarni bir-biriga ulash</p>
+                </div>
+                <ul>
+
+                    <li><strong>Chipset:</strong> B650, X670 (AMD) / B760, Z790 (Intel)</li>
+                    <li><strong>Form Factor:</strong> ATX, Micro-ATX, Mini-ITX</li>
+                    <li><strong>RAM Slotlari:</strong> 2 yoki 4 ta</li>
+                    <li><strong>PCIe Slotlari:</strong> GPU uchun</li>
+                    <li><strong>M.2 Slotlari:</strong> SSD uchun</li>
+                </ul>
+                <p class="price-tag">$80-500</p>
+            </section>
+
+            <!-- Slayd 11: RAM -->
+            <section>
+                <h2>🎯 RAM (Operativ Xotira)</h2>
+                <h3>Vaqtinchalik "ish stoli"</h3>
+                <div class="component-box">
+                    <p><strong>Vazifasi:</strong> Hozir ishlayotgan dasturlar uchun joy</p>
+                </div>
+                <ul>
+                    <li><strong>Hajmi:</strong> 8GB, 16GB, 32GB, 64GB</li>
+                    <li><strong>Tezlik:</strong> 3200MHz, 3600MHz, 5600MHz</li>
+
+                    <li><strong>Turi:</strong> DDR4, DDR5</li>
+                    <li><strong>Kanal:</strong> Dual-channel (2 ta modul) yaxshiroq</li>
+                </ul>
+                <p class="highlight">Ofis: 8GB minimum, Gaming: 16GB, Professional: 32GB+</p>
+                <p class="price-tag">DDR4: $30-150 / DDR5: $50-250</p>
+            </section>
+
+            <!-- Slayd 12: Storage - SSD vs HDD -->
+            <section>
+                <h2>💾 Storage (Xotira)</h2>
+                <h3>Ma'lumotlar saqlash joyi</h3>
+                <div class="grid-2">
+                    <div class="component-box">
+                        <h3>⚡ SSD (Tez)</h3>
+                        <p>250GB-4TB</p>
+                        <p>500-7000 MB/s</p>
+                        <p class="price-tag">$30-400</p>
+                    </div>
+                    <div class="component-box">
+                        <h3>📀 HDD (Arzon)</h3>
+
+                        <p>1TB-10TB</p>
+                        <p>100-200 MB/s</p>
+                        <p class="price-tag">$40-250</p>
+                    </div>
+                </div>
+                <p class="highlight">Tavsiya: 500GB SSD (OS) + 2TB HDD (fayllar)</p>
+                <p class="small-text">SSD turlari: SATA (sekinroq), NVMe M.2 (tezroq)</p>
+            </section>
+
+            <!-- Slayd 13: PSU -->
+            <section>
+                <h2>⚡ PSU (Quvvat Bloki)</h2>
+                <h3>Elektr energiya manbai</h3>
+                <div class="component-box">
+                    <p><strong>Vazifasi:</strong> Barcha qismlarga tok berish</p>
+                </div>
+                <ul>
+                    <li><strong>Quvvat:</strong> 450W, 550W, 650W, 750W, 850W+</li>
+                    <li><strong>80+ Sertifikat:</strong> Bronze, Silver, Gold, Platinum</li>
+                    <li><strong>Modulli:</strong> Kerakli kabellarni ulash</li>
+
+                </ul>
+                <p class="warning">⚠️ Arzon PSU olishdan ehtiyot bo'ling - xavfli!</p>
+                <p class="highlight">Ofis: 450W, Gaming: 650-750W, High-end: 850W+</p>
+                <p class="price-tag">$50-200</p>
+            </section>
+
+            <!-- Slayd 14: Cooling -->
+            <section>
+                <h2>🌊 Cooling (Sovutish Tizimi)</h2>
+                <h3>Qizib ketmaslik uchun</h3>
+                <div class="grid-2">
+                    <div class="component-box">
+                        <h3>🌀 Air Cooling</h3>
+                        <p>Fan + radiator</p>
+                        <p>Arzon, ishonchli</p>
+                        <p class="price-tag">$20-100</p>
+                    </div>
+                    <div class="component-box">
+                        <h3>💧 Liquid Cooling</h3>
+                        <p>Suv/suyuqlik bilan</p>
+                        <p>Qimmat, samaraliroq</p>
+
+                        <p class="price-tag">$80-300</p>
+                    </div>
+                </div>
+                <p class="highlight">Ko'pchilik uchun Air Cooling yetarli</p>
+                <p class="small-text">Gaming/Overclocking: Liquid cooling yaxshiroq</p>
+            </section>
+
+            <!-- Slayd 15: Case -->
+            <section>
+                <h2>📦 Case (Korpus)</h2>
+                <h3>Hammasi ichiga joylashadi</h3>
+                <div class="component-box">
+                    <p><strong>Vazifasi:</strong> Himoya, tashkillashtirish, havo oqimi</p>
+                </div>
+                <ul>
+                    <li><strong>O'lchami:</strong> Full Tower, Mid Tower, Mini Tower</li>
+                    <li><strong>Fan joylari:</strong> 3-10 ta</li>
+                    <li><strong>Material:</strong> Metal, plastik, shisha</li>
+                    <li><strong>RGB:</strong> Yorug'lik effektlari (ixtiyoriy)</li>
+                </ul>
+
+                <p class="price-tag">$40-300</p>
+            </section>
+
+            <!-- Slayd 16: Qismlarni tanlash qoidalari -->
+            <section>
+                <h2>🎯 Qismlarni Qanday Tanlash?</h2>
+                <h3>Maqsadingizga qarab tanlang</h3>
+                <div class="component-box">
+                    <h4>💼 Ofis/O'qish</h4>
+                    <p>i3/Ryzen 3 + 8GB RAM + 256GB SSD</p>
+                    <p class="price-tag">~$400-600</p>
+                </div>
+                <div class="component-box">
+                    <h4>🎮 Gaming</h4>
+                    <p>i5/Ryzen 5 + RTX 4060/RX 7600 + 16GB RAM + 500GB SSD</p>
+                    <p class="price-tag">~$900-1500</p>
+                </div>
+                <div class="component-box">
+                    <h4>🎬 Video Editing/3D</h4>
+                    <p>i7/Ryzen 7 + RTX 4070+ + 32GB RAM + 1TB SSD</p>
+                    <p class="price-tag">~$1500-3000</p>
+                </div>
+
+            </section>
+
+            <!-- Slayd 17: Moslik (Compatibility) - 1 -->
+            <section>
+                <h2>🔗 Moslik: Nima Nima bilan Ishlaydi?</h2>
+                <h3>1. CPU ⟷ Motherboard</h3>
+                <div class="component-box">
+                    <p class="compatibility-good">✅ Intel i5-13400 + B760 motherboard</p>
+                    <p class="compatibility-good">✅ AMD Ryzen 5 7600 + B650 motherboard</p>
+                    <p class="compatibility-bad">❌ Intel CPU + AMD motherboard</p>
+                    <p class="compatibility-bad">❌ Eski avlod CPU + yangi motherboard</p>
+                </div>
+                <p class="highlight">Socket turi mos bo'lishi kerak!</p>
+                <p class="small-text">Intel: LGA1700, LGA1200 / AMD: AM5, AM4</p>
+            </section>
+
+            <!-- Slayd 18: Moslik - 2 -->
+            <section>
+                <h2>🔗 Moslik: Nima Nima bilan Ishlaydi?</h2>
+                <h3>2. RAM ⟷ Motherboard</h3>
+
+                <div class="component-box">
+                    <p class="compatibility-good">✅ DDR4 RAM + DDR4 motherboard</p>
+                    <p class="compatibility-good">✅ DDR5 RAM + DDR5 motherboard</p>
+                    <p class="compatibility-bad">❌ DDR4 RAM + DDR5 motherboard</p>
+                    <p class="compatibility-bad">❌ DDR5 RAM + DDR4 motherboard</p>
+                </div>
+                <p class="highlight">RAM turi motherboard bilan mos bo'lishi shart!</p>
+                <p class="warning">⚠️ AMD 7000+ va Intel 12-avlod+ asosan DDR5</p>
+            </section>
+
+            <!-- Slayd 19: Moslik - 3 -->
+            <section>
+                <h2>🔗 Moslik: Nima Nima bilan Ishlaydi?</h2>
+                <h3>3. PSU ⟷ GPU</h3>
+                <div class="component-box">
+                    <p class="compatibility-good">✅ RTX 4060 (115W) + 550W PSU</p>
+                    <p class="compatibility-good">✅ RTX 4090 (450W) + 850W PSU</p>
+
+                    <p class="compatibility-bad">❌ RTX 4080 (320W) + 450W PSU</p>
+                </div>
+                <p class="highlight">PSU quvvati barcha qismlar uchun yetarli bo'lishi kerak!</p>
+                <p class="small-text">Formula: GPU watt + CPU watt + 150W = minimal PSU</p>
+            </section>
+
+            <!-- Slayd 20: Moslik - 4 -->
+            <section>
+                <h2>🔗 Moslik: Nima Nima bilan Ishlaydi?</h2>
+                <h3>4. Boshqa muhim mosliklар</h3>
+                <ul>
+                    <li><strong>GPU ⟷ Case:</strong> GPU uzunligi casega sig'ishi kerak</li>
+                    <li><strong>Motherboard ⟷ Case:</strong> ATX case uchun ATX motherboard</li>
+                    <li><strong>Cooling ⟷ Case:</strong> Radiator o'lchami mos bo'lishi kerak</li>
+                    <li><strong>SSD ⟷ Motherboard:</strong> M.2 slot bor bo'lishi kerak</li>
+                </ul>
+                <p class="warning">⚠️ Xarid qilishdan oldin o'lchamlarni tekshiring!</p>
+
+            </section>
+
+            <!-- Slayd 21: Qismlar orasidagi bog'liqlik -->
+            <section>
+                <h2>🔄 Qismlar Bog'liqligi</h2>
+                <h3>Hamma narsa qanday ishlaydi?</h3>
+                <ul>
+                    <li><strong>CPU:</strong> Buyruqlarni bajaradi ➜ RAM dan ma'lumot oladi</li>
+                    <li><strong>RAM:</strong> Vaqtincha ma'lumot saqlaydi ➜ CPU bilan ishlaydi</li>
+                    <li><strong>GPU:</strong> Grafika ishlarini bajaradi ➜ Monitor ga signal yuboradi</li>
+                    <li><strong>Storage:</strong> Doimiy ma'lumot saqlaydi ➜ RAM ga yuklanadi</li>
+                    <li><strong>Motherboard:</strong> Barchasini birlashtiradi ➜ Ma'lumot oqimini boshqaradi</li>
+                    <li><strong>PSU:</strong> Hammaga energiya beradi ➜ Tizimni jonlantiradi</li>
+                </ul>
+            </section>
+
+            <!-- Slayd 22: Ishlash jarayoni -->
+            <section>
+                <h2>⚙️ Kompyuter Qanday Ishlaydi?</h2>
+
+                <h3>Misol: O'yin o'ynash</h3>
+                <ol>
+                    <li><strong>Storage:</strong> O'yin fayllari saqlanadi</li>
+                    <li><strong>RAM:</strong> O'yin RAM ga yuklanadi (tez kirish uchun)</li>
+                    <li><strong>CPU:</strong> O'yin logikasini qayta ishlaydi</li>
+                    <li><strong>GPU:</strong> Grafikani render qiladi</li>
+                    <li><strong>Monitor:</strong> Rasm ko'rsatiladi</li>
+                </ol>
+                <p class="highlight">Barchasi millisoniyalarda ishlaydi!</p>
+            </section>
+
+            <!-- Slayd 23: Xarid qilish maslahatlari - 1 -->
+            <section>
+                <h2>💡 Xarid Qilish Maslahatlari</h2>
+                <h3>Nimalarga e'tibor berish kerak?</h3>
+                <ul>
+                    <li>✅ <strong>Maqsadingizni aniqlang:</strong> Ofis? Gaming? Editing?</li>
+                    <li>✅ <strong>Byudjetni belgilang:</strong> Qancha pul ajratdingiz?</li>
+
+                    <li>✅ <strong>Mosllikni tekshiring:</strong> Hamma qismlar mos keladimi?</li>
+                    <li>✅ <strong>Reviewlarni o'qing:</strong> Boshqalar nima deydi?</li>
+                    <li>✅ <strong>Kafolatni tekshiring:</strong> 1-3 yil kafolat bormi?</li>
+                </ul>
+            </section>
+
+            <!-- Slayd 24: Xarid qilish maslahatlari - 2 -->
+            <section>
+                <h2>💡 Xarid Qilish Maslahatlari</h2>
+                <h3>Umumiy xatolar</h3>
+                <ul>
+                    <li class="warning">❌ Arzon PSU olish (xavfli!)</li>
+                    <li class="warning">❌ Kelajakka o'ylamaslik (kengayish imkoniyati)</li>
+                    <li class="warning">❌ Mosllikni tekshirmaslik</li>
+                    <li class="warning">❌ Sovutishni e'tiborsiz qoldirish</li>
+                    <li class="warning">❌ Faqat GPU ga pul sarflash (balansli bo'lishi kerak)</li>
+                </ul>
+
+            </section>
+
+            <!-- Slayd 25: Bottleneck tushunchasi -->
+            <section>
+                <h2>⚠️ Bottleneck (Tor bo'g'in)</h2>
+                <h3>Balans muhim!</h3>
+                <div class="component-box">
+                    <p><strong>Bottleneck:</strong> Bir qism boshqalarni sekinlashtiradi</p>
+                </div>
+                <ul>
+                    <li class="warning">❌ i3 + RTX 4090 → CPU bottleneck</li>
+                    <li class="warning">❌ i9 + GTX 1050 → GPU bottleneck</li>
+                    <li class="compatibility-good">✅ i5 + RTX 4060 → Balanslangan</li>
+                    <li class="compatibility-good">✅ i7 + RTX 4070 → Balanslangan</li>
+                </ul>
+                <p class="highlight">Barcha qismlar bir-biriga mos bo'lishi kerak!</p>
+            </section>
+
+            <!-- Slayd 26: Kelajakka tayyorgarlik -->
+            <section>
+                <h2>🔮 Kelajakka Tayyorgarlik</h2>
+
+                <h3>Upgrade (Yangilash) imkoniyati</h3>
+                <ul>
+                    <li>✅ <strong>Motherboard:</strong> Kelajakda CPU upgrade qilish uchun yangi socket</li>
+                    <li>✅ <strong>PSU:</strong> Kuchli GPU qo'shish uchun yetarli quvvat</li>
+                    <li>✅ <strong>RAM:</strong> Bo'sh slotlar qoldiring (2 dan 4 ga o'tish)</li>
+                    <li>✅ <strong>Case:</strong> Katta case - ko'proq joy</li>
+                    <li>✅ <strong>SSD:</strong> Qo'shimcha M.2 slotlari</li>
+                </ul>
+                <p class="highlight">Kelajakda yangilash osonroq bo'ladi!</p>
+            </section>
+
+            <!-- Slayd 27: Yig'ish jarayoni -->
+            <section>
+                <h2>🔧 Kompyuter Yig'ish</h2>
+                <h3>Asosiy qadamlar</h3>
+                <ol>
+                    <li>CPU ni motherboard ga o'rnatish</li>
+                    <li>Cooling o'rnatish</li>
+
+                    <li>RAM ni joylashtirish</li>
+                    <li>Motherboard ni case ga o'rnatish</li>
+                    <li>PSU ni o'rnatish</li>
+                    <li>Storage (SSD/HDD) ni ulash</li>
+                    <li>GPU ni o'rnatish</li>
+                    <li>Barcha kabellarni ulash</li>
+                    <li>Tekshirish va yoqish!</li>
+                </ol>
+                <p class="warning">⚠️ Ehtiyot bo'ling va qo'llanmani o'qing!</p>
+            </section>
+
+            <!-- Slayd 28: Texnik terminlar lug'ati -->
+            <section>
+                <h2>📖 Muhim Terminlar</h2>
+                <div class="small-text">
+                    <ul>
+                        <li><strong>BIOS/UEFI:</strong> Kompyuter yonganida ishlaydigan asosiy dastur</li>
+                        <li><strong>Overclocking:</strong> Qismlarni standartdan tezroq ishlashga sozlash</li>
+                        <li><strong>TDP:</strong> Thermal Design Power - issiqlik va energiya iste'moli</li>
+
+                        <li><strong>Bandwidth:</strong> Ma'lumot o'tkazish tezligi</li>
+                        <li><strong>Latency:</strong> Javob berish vaqti (kam = yaxshi)</li>
+                        <li><strong>RGB:</strong> Rangli LED yorug'lik</li>
+                        <li><strong>Throttling:</strong> Qizib ketganda tezlikni pasaytirish</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Slayd 29: Foydali veb saytlar -->
+            <section>
+                <h2>🌐 Foydali Manbalar</h2>
+                <ul>
+                    <li><strong>PCPartPicker.com:</strong> Moslikni tekshirish, narxlarni solishtirish</li>
+                    <li><strong>UserBenchmark.com:</strong> Qismlarni solishtirish</li>
+                    <li><strong>Tom's Hardware:</strong> Reviewlar va guide'lar</li>
+                    <li><strong>Reddit (r/buildapc):</strong> Maslahat so'rash</li>
+                    <li><strong>YouTube:</strong> Yig'ish videolari</li>
+                </ul>
+            </section>
+
+            <!-- Slayd 30: Misol konfiguratsiyalar -->
+
+            <section>
+                <h2>🎯 Misol: Budget Gaming PC</h2>
+                <h3>~$900-1000</h3>
+                <ul>
+                    <li><strong>CPU:</strong> AMD Ryzen 5 5600 - $130</li>
+                    <li><strong>GPU:</strong> NVIDIA RTX 4060 - $300</li>
+                    <li><strong>Motherboard:</strong> B550 - $100</li>
+                    <li><strong>RAM:</strong> 16GB DDR4 3200MHz - $50</li>
+                    <li><strong>SSD:</strong> 500GB NVMe - $40</li>
+                    <li><strong>PSU:</strong> 650W 80+ Bronze - $60</li>
+                    <li><strong>Case:</strong> Mid Tower - $60</li>
+                    <li><strong>Cooling:</strong> Stock cooler (bepul CPU bilan)</li>
+                </ul>
+                <p class="highlight">1080p o'yinlar uchun mukammal!</p>
+            </section>
+
+            <!-- Slayd 31: Misol konfiguratsiya 2 -->
+            <section>
+                <h2>🎯 Misol: High-End Gaming PC</h2>
+                <h3>~$2000-2500</h3>
+
+                <ul>
+                    <li><strong>CPU:</strong> Intel i7-14700K - $400</li>
+                    <li><strong>GPU:</strong> NVIDIA RTX 4080 - $1100</li>
+                    <li><strong>Motherboard:</strong> Z790 - $250</li>
+                    <li><strong>RAM:</strong> 32GB DDR5 5600MHz - $150</li>
+                    <li><strong>SSD:</strong> 2TB NVMe Gen4 - $150</li>
+                    <li><strong>PSU:</strong> 850W 80+ Gold - $130</li>
+                    <li><strong>Case:</strong> Premium case - $150</li>
+                    <li><strong>Cooling:</strong> AIO Liquid cooler 280mm - $120</li>
+                </ul>
+                <p class="highlight">4K gaming va professional ish uchun!</p>
+            </section>
+
+            <!-- Slayd 32: Misol konfiguratsiya 3 -->
+            <section>
+                <h2>🎯 Misol: Ofis/O'qish PC</h2>
+                <h3>~$500-600</h3>
+                <ul>
+                    <li><strong>CPU:</strong> Intel i3-13100 - $130</li>
+
+                    <li><strong>GPU:</strong> Kerak emas (integrated)</li>
+                    <li><strong>Motherboard:</strong> B660 - $90</li>
+                    <li><strong>RAM:</strong> 16GB DDR4 3200MHz - $50</li>
+                    <li><strong>SSD:</strong> 500GB - $40</li>
+                    <li><strong>PSU:</strong> 450W 80+ - $50</li>
+                    <li><strong>Case:</strong> Budget case - $50</li>
+                    <li><strong>Cooling:</strong> Stock cooler</li>
+                </ul>
+                <p class="highlight">Word, Excel, browsing uchun ideal!</p>
+            </section>
+
+            <!-- Slayd 33: Parvarishlash -->
+            <section>
+                <h2>🧹 Kompyuter Parvarishlash</h2>
+                <h3>Uzoq umr ko'rishi uchun</h3>
+                <ul>
+                    <li>🌀 <strong>Tozalash:</strong> 3-6 oyda bir marta ichini tozalang</li>
+                    <li>🌡️ <strong>Haroratni kuzatish:</strong> 70-80°C dan oshmasligi kerak</li>
+
+                    <li>🔄 <strong>Yangilanishlar:</strong> Driver va BIOS ni yangilang</li>
+                    <li>💾 <strong>Backup:</strong> Muhim fayllarni zaxiralang</li>
+                    <li>🔌 <strong>Elektr:</strong> UPS (to'xtovsiz quvvat manbai) ishlatish yaxshi</li>
+                </ul>
+            </section>
+
+            <!-- Slayd 34: Muammolarni hal qilish -->
+            <section>
+                <h2>🔧 Tez-tez Uchraydigan Muammolar</h2>
+                <ul>
+                    <li><strong>Yonmaydi:</strong> PSU, kabel ulanishlarini tekshiring</li>
+                    <li><strong>Sekin ishlaydi:</strong> RAM, SSD, viruslar</li>
+                    <li><strong>Qizib ketadi:</strong> Fan, thermal paste, havo oqimi</li>
+                    <li><strong>O'yin sekin:</strong> Driver, GPU, bottleneck</li>
+                    <li><strong>BSOD (ko'k ekran):</strong> Driver, RAM, hardware muammo</li>
+                </ul>
+                <p class="small-text">Muammo bo'lsa, error kodni Google da qidiring!</p>
+
+            </section>
+
+            <!-- Slayd 35: Kelajak tendensiyalari -->
+            <section>
+                <h2>🚀 Kelajak Tendensiyalari</h2>
+                <h3>Nima kutish kerak?</h3>
+                <ul>
+                    <li>🔮 <strong>DDR5:</strong> Keng tarqaladi, arzonlashadi</li>
+                    <li>⚡ <strong>PCIe 5.0:</strong> Yanada tez SSD va GPU</li>
+                    <li>🤖 <strong>AI:</strong> AI uchun maxsus qismlar (NPU)</li>
+                    <li>🌐 <strong>Cloud Gaming:</strong> Kuchli PC kerak bo'lmasligi mumkin</li>
+                    <li>♻️ <strong>Energiya samaradorligi:</strong> Kam elektr iste'mol qilish</li>
+                    <li>📱 <strong>Integratsiya:</strong> Laptop va desktop farqi kamayadi</li>
+                </ul>
+            </section>
+
+            <!-- Slayd 36: Xulosa -->
+            <section>
+                <h2>✅ Xulosa</h2>
+                <h3>Asosiy fikrlar</h3>
+                <ul>
+
+                    <li>✅ Maqsadingizni bilib oling (Ofis, Gaming, Professional)</li>
+                    <li>✅ Mosllikka e'tibor bering (CPU-Motherboard, RAM-Motherboard, PSU-GPU)</li>
+                    <li>✅ Balansli konfiguratsiya yarating (bottleneck bo'lmasligi uchun)</li>
+                    <li>✅ Kelajakni o'ylang (upgrade imkoniyati)</li>
+                    <li>✅ Sifatli PSU oling (xavfsizlik uchun)</li>
+                    <li>✅ Sovutishni unutmang</li>
+                </ul>
+                <p class="highlight">Muvaffaqiyatli kompyuter yig'ing! 🎉</p>
+            </section>
+
+            <!-- Slayd 37: Savol-javob -->
+            <section>
+                <h2>❓ Savollar?</h2>
+                <br>
+                <h3>Qo'shimcha ma'lumot:</h3>
+                <ul class="small-text">
+                    <li>YouTube kanalingizda ko'rishguncha!</li>
+                    <li>Izohda savol qoldiring</li>
+
+                    <li>Keyingi videoda yanada batafsil!</li>
+                </ul>
+                <br><br>
+                <h1>🙏 Rahmat!</h1>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            slideNumber: true,
+            transition: 'slide',
+            backgroundTransition: 'fade',
+            width: 1280,
+            height: 720,
+            center: true,
+            margin: 0.1,
+            controls: true,
+            progress: true,
+            keyboard: true,
+            overview: true,
+            touch: true,
+            loop: false,
+            autoSlide: 0,
+            mouseWheel: false
+        });
+    </script>
+</body>
+</html>
